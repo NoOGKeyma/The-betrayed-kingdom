@@ -6,8 +6,9 @@ switch (button_id)
 	ObjPause.update_pause();
 	break;
 	
-	case 1: //Settings
+	case 1: //Retry
 	
+	game_restart();
 	break;
 	
 	case 2: //Quit
