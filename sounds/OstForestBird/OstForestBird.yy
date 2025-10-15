@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"OstForestBird",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":7.119433,
+  "name":"OstForestBird",
+  "parent":{
+    "name":"OstForest",
+    "path":"folders/Sonidos/OstForest.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"OstForestBird.mp3",
+  "type":0,
+  "volume":1.0,
+}
